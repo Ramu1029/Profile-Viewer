@@ -1,0 +1,29 @@
+body{
+  background-color: #ffffff;
+}
+.responsive-search-bar-section {
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  width: 100%;
+}
+@media (min-width: 768px) {
+  .responsive-search-bar-section {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+}
+.profile-list-container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+@media (min-width: 768px) {
+  .profile-list-container {
+    gap: 18px;
+  }
+}
